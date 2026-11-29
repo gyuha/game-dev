@@ -1,245 +1,358 @@
 ---
-title: '게임 개발 AI 에이전트의 79개 스킬을 자동으로 고르는 라우터'
-description: 'Awesome Gamedev Agent Skills가 Godot·Unity·Unreal 등 12개 엔진을 대상으로 게임 개발 작업에 맞는 스킬을 선택하고 로드하는 구조를 살펴본다.'
-pubDate: '2026-11-26'
+title: "awesome-gamedev-agent-skills: 게임 엔진에 맞는 AI 스킬을 자동으로 고르는 라우터"
+description: "Godot·Unity·Unreal·Three.js·Bevy·Roblox 등 12개 엔진을 지원하는 79개 게임 개발 스킬과 라우터의 구조, 설치 방법, 검증 결과를 정리합니다."
+pubDate: 2026-11-29
 category: resources
-tags:
-  - ai-game-dev
-  - coding-agent
-  - game-tools
-  - godot
-  - unity
-  - open-source
-source: 'https://www.threads.com/share/BAcrI-6Eur'
-heroImage: './awesome-gamedev-agent-skills-router-hero.png'
+tags: ["AI 게임 개발", "게임 개발 도구", "코딩 에이전트", "Godot", "Unity", "Unreal Engine", "Three.js"]
+heroImage: "./awesome-gamedev-agent-skills-router-hero.png"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
 ---
 
-![게임 개발 요청을 엔진과 작업별 스킬로 나누는 AI 에이전트 라우터](./awesome-gamedev-agent-skills-router-hero.png)
+![게임 엔진과 개발 작업에 맞는 AI 스킬을 자동으로 연결하는 라우터 대표 이미지](./awesome-gamedev-agent-skills-router-hero.png)
 
-게임 개발용 코딩 에이전트에 기능을 추가할 때 스킬을 하나씩 설치하는 방식은 프로젝트가 커질수록 관리하기 어려워진다. Godot 이동 시스템, Unity 인벤토리, 웹게임 테스트, 에셋 제작처럼 작업마다 필요한 지침이 다른데, 모든 지침을 항상 에이전트에게 보여 주면 선택지가 너무 많아지고 컨텍스트도 불필요하게 커진다.
+AI 코딩 에이전트에게 게임을 만들어 달라고 할 때 자주 생기는 문제는 필요한 지식이 부족해서가 아닙니다. 오히려 엔진 API, 장르 설계, 입력, 물리, UI, 저장, 최적화, 배포 등 너무 많은 지식이 한꺼번에 섞인다는 데 있습니다.
 
-Threads에서 소개된 [Awesome Gamedev Agent Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)는 이 문제를 게임 개발 작업용 스킬 라우터로 해결한다. 프로젝트의 엔진과 사용자의 요청을 읽고, 수십 개의 스킬 중 현재 작업에 맞는 두세 개를 먼저 연결한 뒤 에이전트가 코드를 작성하도록 하는 구조다.
+Godot 프로젝트에 Unity 예제를 적용하거나, Three.js 프로젝트에 Unreal 방식의 개념을 끌어오면 코드는 그럴듯해 보여도 실제 프로젝트에서는 바로 사용할 수 없습니다. 스킬을 많이 설치해도 에이전트가 어떤 내용을 먼저 읽어야 하는지 판단하지 못하면 컨텍스트만 커지고 선택 정확도는 떨어질 수 있습니다.
+
+`gamedev-skills/awesome-gamedev-agent-skills`는 이 문제를 “게임 엔진과 작업을 감지해 필요한 최소 스킬을 선택하는 라우터”로 해결하려는 저장소입니다. README 기준으로 12개 엔진을 대상으로 79개의 스킬과 라우터를 제공하며, 엔진 기초·공통 개발 분야·장르·제작 워크플로를 조합합니다.
 
 <!--more-->
 
 ## Sources
 
-- [Threads 원문](https://www.threads.com/share/BAcrI-6Eur) — 79개 게임 개발 스킬과 라우터의 사용 사례를 소개한 게시물.
-- [Awesome Gamedev Agent Skills 공식 저장소](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — 스킬 목록, 설치 방법, 지원 엔진과 라우터 개요.
-- [공식 설치 문서](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/docs/INSTALLATION.md) — `skills` CLI와 에이전트별 설치 경로.
-- [공식 호환성 문서](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/docs/COMPATIBILITY.md) — Agent Skills 형식과 도구별 탐색 경로.
-- [라우터 SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/router/SKILL.md) — 요청을 엔진·분야·작업별 스킬로 연결하는 라우팅 규칙.
+- [awesome-gamedev-agent-skills 공식 저장소](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+- [버전 지원표](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/docs/VERSION-SUPPORT.md)
+- [평가 결과](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/evals/RESULTS.md)
+- [라우터 스킬](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/router/SKILL.md)
 
-> 저장소의 스킬 수, 지원 엔진 버전, 테스트 결과는 저장소가 갱신되면 바뀔 수 있다. 아래의 수치와 버전은 이 글을 작성한 2026년 11월 26일에 공식 README에서 확인한 값이다.
+## 저장소의 핵심 구조
 
-## 1. 핵심은 스킬의 개수보다 선택 계층이다
-
-이 저장소는 공식 README 기준으로 12개 엔진을 위한 79개의 게임 개발 스킬과 라우터를 제공한다. 지원 대상에는 Godot, Unity, Unreal, Ebitengine, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Defold, Roblox가 포함된다.
-
-여기서 라우터는 모든 스킬의 내용을 매번 한꺼번에 실행하는 시스템이 아니다. 에이전트가 사용자의 자연어 요청과 프로젝트 파일을 바탕으로 엔진과 작업을 추정하고, 관련성이 높은 스킬을 소수만 선택하는 진입점이다.
+이 저장소는 모든 정보를 하나의 거대한 게임 개발 문서에 넣지 않습니다. 스킬을 다음 네 가지 층으로 분리하고, 요청에 따라 필요한 조합만 읽도록 합니다.
 
 ```mermaid
 flowchart TD
-    A[개발자의 자연어 요청] --> B[프로젝트 파일과 엔진 확인]
-    B --> C[라우터: 엔진·작업·장르 분류]
-    C --> D[관련 스킬 2~3개 선택]
-    D --> E[선택된 SKILL.md 로드]
-    E --> F[코드 작성·실행·검증]
-    classDef inputTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef routeTone fill:#e0c8ef,stroke:#a57ebd,color:#333
-    classDef actionTone fill:#c0ecd3,stroke:#70a98b,color:#333
-    class A,B inputTone
-    class C,D routeTone
-    class E,F actionTone
+    A[사용자 요청과 프로젝트 파일] --> B[엔진 감지]
+    B --> C[개발 분야 분류]
+    C --> D[장르 분류]
+    D --> E[워크플로 분류]
+    E --> F[최소 스킬 조합]
+    F --> G[에이전트가 코드 작성·검증]
+
+    classDef input fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef route fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef output fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A input
+    class B,C,D,E,F route
+    class G output
 ```
 
-이 방식의 장점은 두 가지다.
+### 엔진 스킬
 
-1. **컨텍스트 절약**: 현재 작업과 관계없는 스킬의 긴 설명을 매번 읽히지 않는다.
-2. **선택 기준의 표준화**: 개발자가 스킬 이름을 기억하지 않아도 “Godot 플랫폼 게임에 이중 점프를 추가해 달라”처럼 요청할 수 있다.
+프로젝트 파일을 보고 어떤 엔진인지 판단합니다.
 
-반대로 라우터가 잘못된 엔진이나 작업을 감지하면 적절한 지침이 로드되지 않을 수 있다. 따라서 중요한 작업에서는 어떤 스킬이 선택되었는지, 그 스킬이 요구하는 엔진 버전과 검증 절차가 무엇인지 확인해야 한다.
+- Godot: `project.godot`
+- Unity: `Assets/`와 `ProjectSettings/ProjectVersion.txt`
+- Unreal: `*.uproject`
+- Phaser·PixiJS·Three.js: `package.json` 의존성
+- Bevy: `Cargo.toml`의 Bevy 의존성
+- Ebitengine: `go.mod`의 Ebitengine 의존성
+- Defold: `game.project`
+- LÖVE: `conf.lua` 또는 `main.lua`의 `love.*`
+- pygame: `pygame` import
+- Roblox: `.rbxl(x)` 또는 Rojo 프로젝트 파일
 
-## 2. 스킬은 작업별 플레이북으로 동작한다
+라우터는 엔진을 최대 하나로 선택하도록 설계되어 있습니다. 여러 엔진이 섞인 저장소라면 실제 실행 진입점과 의존성을 확인한 뒤 대상 프로젝트를 구분해야 합니다.
 
-이 프로젝트의 각 스킬은 일반적인 프롬프트 모음이라기보다 `SKILL.md` 파일로 구성된 작업별 플레이북이다. 파일에는 스킬의 역할, 적용 범위, 다른 스킬과의 관계, 자주 발생하는 실수, 작업이 끝난 뒤 실행할 검사가 들어간다.
+### 분야 스킬
+
+엔진에 종속되지 않는 개념은 별도의 discipline 스킬로 제공합니다.
+
+- `create-game-assets`: 일관된 게임 아트와 에셋 제작
+- `game-ai`: 적·NPC AI, FSM, 인식, 조향, A* 경로 탐색
+- `procedural-gen`: 시드 기반 생성, 던전, 노이즈, 전리품
+- `save-systems`: 저장 슬롯, 자동 저장, 마이그레이션
+- `shader-programming`: 디졸브, 아웃라인, Fresnel, 포스트 프로세싱
+- `physics-tuning`: 고정 타임스텝, CCD, 감쇠, 솔버 반복
+- `input-systems`: 액션 매핑, 데드존, 입력 버퍼, 리바인딩
+- `game-feel`: 화면 흔들림, 히트스톱, 넉백, 트윈
+- `game-ui-ux`: HUD, 메뉴, 스케일링, 안전 영역, 접근성
+- `camera-systems`: 팔로우, 데드존, 오빗, 1인칭 시점
+- `performance-optimization`: CPU/GPU 병목, 드로 콜, 풀링, GC 스파이크
+
+### 장르 스킬
+
+플랫폼 게임, 로그라이크, RPG, FPS, 타워 디펜스, 카드 게임, 비주얼 노벨, 생존 제작, 퍼즐처럼 전체 구조가 필요한 장르는 별도 스킬로 조합합니다.
+
+### 워크플로 스킬
+
+게임잼, 빠른 프로토타입, Steam 배포, itch.io 배포, GDD 작성 같은 제작 과정과 출시 작업은 워크플로 스킬로 분리됩니다.
+
+## 라우터는 어떻게 스킬을 고르는가
+
+라우터는 사용자가 스킬 이름을 직접 입력하지 않아도 되도록 설계되었습니다. 예를 들어 다음 요청을 보겠습니다.
+
+```text
+Godot에서 플레이어에게 이중 점프를 추가해 줘.
+```
+
+라우터는 프로젝트의 `project.godot`를 보고 Godot을 선택한 뒤, 요청의 “이중 점프”를 2D 이동과 플랫폼 게임 작업으로 분류합니다. 결과적으로 Godot 이동 스킬과 플랫폼 장르 스킬을 조합하고, 불필요한 Unity나 Unreal 문서는 읽지 않습니다.
+
+```mermaid
+sequenceDiagram
+    participant U as 사용자
+    participant R as Router
+    participant P as 프로젝트 파일
+    participant S as 선택된 스킬
+    participant A as AI 에이전트
+
+    U->>R: "Godot 이중 점프 추가"
+    R->>P: 엔진 지문과 버전 확인
+    P-->>R: project.godot / Godot 버전
+    R->>R: 엔진·분야·장르 분류
+    R->>S: Godot 이동 + 플랫폼 스킬 로드
+    S-->>A: API·구현 규칙·검증 절차
+    A-->>U: 코드 수정과 테스트 결과
+```
+
+라우터 스킬 문서가 설명하는 순서는 다음과 같습니다.
+
+1. 프로젝트 지문으로 엔진과 버전을 감지합니다.
+2. 요청에서 개발 분야, 장르, 워크플로를 분류합니다.
+3. 소유권 규칙에 따라 최소 조합을 결정합니다.
+4. 엔진 버전에 맞는 공식 문서와 API를 확인합니다.
+5. 선택된 스킬의 본문만 읽습니다.
+6. 엔진 기초 → 분야 → 장르 → 워크플로 순서로 조합합니다.
+
+이 구조는 “스킬을 많이 설치하는 것”과 “현재 작업에 필요한 지식을 정확히 불러오는 것”을 분리합니다.
+
+## 12개 엔진을 어떻게 다루는가
+
+### Godot
+
+Godot 그룹은 GDScript, 노드와 씬, 시그널, 2D 이동, TileMap, 물리, UI, 애니메이션, 셰이더, 리소스, 오디오, 멀티플레이어, 내보내기, C#과 headless 테스트를 다룹니다.
+
+### Unity
+
+Unity 그룹은 C# 스크립팅, Input System, 2D·3D 물리, 애니메이션, ScriptableObject, Tilemap, NavMesh, 빌드 파이프라인, 빌드 크기 분석을 다룹니다.
+
+### Unreal Engine
+
+Unreal 그룹은 Blueprint, C++ 게임플레이, Enhanced Input, Behavior Tree·Blackboard·EQS, Niagara, 패키징을 다룹니다.
+
+### 웹 엔진
+
+Phaser, PixiJS, Three.js를 별도로 다룹니다. Three.js에는 장면 설정, GLTF/GLB 로딩, 재질과 조명 스킬이 있습니다. Three.js 스킬은 다른 엔진의 API 예제를 섞지 않고, 버전이 고정된 웹 런타임을 기준으로 작성됩니다.
+
+### 기타 엔진
+
+Ebitengine, Bevy, pygame, LÖVE, Defold, Roblox도 포함됩니다. Roblox는 Luau, DataStore, UI, 네트워킹, 캐릭터, 물리, Studio 워크플로, 시뮬레이터 경제처럼 플랫폼 특유의 영역을 세분화합니다.
 
 ```mermaid
 flowchart LR
-    A[SKILL.md 메타데이터] --> B[에이전트의 스킬 목록]
-    B --> C[라우터의 후보 선택]
-    C --> D[선택된 플레이북 본문]
-    D --> E[구현 규칙과 완료 검사]
-    classDef metaTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef routeTone fill:#e0c8ef,stroke:#a57ebd,color:#333
-    classDef verifyTone fill:#fde8c0,stroke:#b99b5c,color:#333
-    class A,B metaTone
-    class C,D routeTone
-    class E verifyTone
+    A[엔진 감지] --> B[엔진 전용 API]
+    A --> C[공통 분야 스킬]
+    A --> D[장르 조합]
+    B --> E[프로젝트에 맞는 구현]
+    C --> E
+    D --> E
+
+    classDef detect fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef skill fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef output fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A detect
+    class B,C,D skill
+    class E output
 ```
 
-이 구조는 “에이전트가 코드를 작성한다”는 말의 범위를 좁혀 준다. 예를 들어 Godot 이동 스킬은 단순히 이동 코드를 출력하는 데서 끝나지 않고, 프로젝트의 입력 구조와 물리 업데이트 위치를 확인하고 테스트 가능한 방식으로 구현하도록 유도할 수 있다.
+## 스킬 소유권 규칙이 필요한 이유
 
-다만 `SKILL.md`가 있다고 해서 에이전트가 실제 게임을 완벽하게 검증해 주는 것은 아니다. 스킬이 안내하는 검사 명령을 실행할 수 있는 환경인지, 프로젝트가 해당 엔진 버전과 의존성을 갖추었는지, 실행 결과를 사람이 확인했는지는 별도의 문제다.
+한 요청이 여러 스킬에 걸치는 경우가 많습니다. 예를 들어 “Unreal Behavior Tree로 적 AI를 만들어 줘”라는 요청에는 일반 AI 설계와 Unreal 에셋 구현이 모두 포함됩니다.
 
-## 3. Godot 요청은 엔진 스킬과 장르 스킬로 나뉜다
+저장소는 이런 경우 어떤 스킬이 주도권을 가져야 하는지 규칙으로 정합니다.
 
-원문이 든 Godot 이중 점프 사례는 라우터의 역할을 이해하기 좋은 예다. 이 요청에는 최소한 두 종류의 지식이 필요하다.
-
-- **엔진 지식**: Godot 프로젝트 구조, 노드, 입력, 물리 프레임, GDScript.
-- **게임플레이 지식**: 플랫폼 게임의 지상·공중 상태, 점프 횟수 초기화, 낙하 처리.
-
-라우터는 요청을 엔진 하나와 작업 하나로 단순하게 매칭하는 대신, 엔진별 스킬과 장르·기능별 스킬을 함께 선택하는 방향으로 설계되어 있다.
+- 엔진에 독립적인 Behavior Tree 코드: `ai-behavior-trees-utility-ai`가 주도
+- Unreal Behavior Tree·Blackboard·EQS: `unreal-behavior-trees`가 주도
+- Godot 테스트와 CI: `godot-gdscript-headless-testing`가 주도
+- 메뉴 구조와 HUD 원칙: `game-ui-ux`가 주도하고 엔진 UI 스킬이 API를 담당
+- 물리 안정성과 엔진 API: `physics-tuning`이 원칙을, 엔진 물리 스킬이 API를 담당
 
 ```mermaid
 flowchart TD
-    A[Godot 이중 점프 요청] --> B[godot-2d-movement]
-    A --> C[platformer]
-    A --> D[테스트 스킬 검토]
-    B --> E[입력·물리·노드 구조]
-    C --> F[점프 횟수·상태 전환]
-    D --> G[화면 없이 실행 가능한 검사]
-    E --> H[통합 구현]
-    F --> H
-    G --> H
-    classDef requestTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef skillTone fill:#e0c8ef,stroke:#a57ebd,color:#333
-    classDef resultTone fill:#c0ecd3,stroke:#70a98b,color:#333
-    class A requestTone
-    class B,C,D skillTone
-    class E,F,G,H resultTone
-```
-
-이 분리는 기능을 재사용하기 좋게 만든다. 플랫폼 게임이 아니더라도 `godot-2d-movement`를 활용할 수 있고, 다른 엔진에서 플랫폼 게임을 만들 때는 엔진 스킬만 바꾸고 장르 스킬의 설계 원칙을 참고할 수 있다.
-
-## 4. Unity 사례는 기능보다 프로젝트 규칙을 먼저 본다
-
-Unity 인벤토리 예시에서는 `ScriptableObject` 설정 에셋과 이벤트 채널 같은 프로젝트 구성 패턴이 중요하다. 인벤토리는 아이템 배열 하나를 만드는 것으로 끝나지 않는다.
-
-- 아이템 정의를 코드와 데이터 중 어디에 둘지
-- 런타임 인벤토리 상태와 에디터 설정을 어떻게 분리할지
-- UI, 저장 시스템, 게임플레이 시스템이 어떤 이벤트를 구독할지
-- 동일한 아이템 정의를 상점·보상·장비에서 어떻게 재사용할지
-
-이런 규칙을 스킬로 문서화해 두면 에이전트가 매번 임의의 싱글턴이나 하드코딩된 아이템 목록을 만들 가능성을 낮출 수 있다. 특히 기존 Unity 프로젝트에 기능을 추가할 때는 새 코드의 동작보다 현재 프로젝트가 이미 사용하는 데이터 흐름을 보존하는 것이 더 중요하다.
-
-```mermaid
-flowchart TD
-    A[Unity 인벤토리 요청] --> B[프로젝트의 기존 구조 확인]
-    B --> C[설정 에셋: 아이템 정의]
-    B --> D[런타임 상태: 보유 수량]
-    B --> E[이벤트 채널: 변경 알림]
-    C --> F[인벤토리 시스템]
-    D --> F
-    E --> G[UI·상점·장비 시스템]
+    A[공유 요청] --> B{무엇이 핵심인가?}
+    B -->|엔진 독립 로직| C[공통 분야 스킬]
+    B -->|엔진 에셋·API| D[엔진 스킬]
+    C --> E[원칙·설계]
+    D --> F[실제 코드·도구]
+    E --> G[통합 구현]
     F --> G
-    classDef inputTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef dataTone fill:#e0c8ef,stroke:#a57ebd,color:#333
-    classDef systemTone fill:#c0ecd3,stroke:#70a98b,color:#333
-    class A,B inputTone
-    class C,D,E dataTone
-    class F,G systemTone
+
+    classDef request fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef decision fill:#FFF4E5,stroke:#D97706,color:#4A2500
+    classDef owner fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef result fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A request
+    class B decision
+    class C,D,E,F owner
+    class G result
 ```
 
-## 5. 웹게임 스킬은 구현·손맛·테스트를 분리한다
+이 규칙이 없으면 동일한 개념을 서로 다른 스킬이 각각 설명하고, 에이전트가 충돌하는 구현을 선택할 수 있습니다. 소유권은 중복을 없애기보다, 중복이 생겼을 때 어느 문서가 기준이 되는지 정하는 장치입니다.
 
-원문과 관련 게시물에서는 웹게임 제작을 `game-engine`, `game-feel`, `develop-web-game`처럼 나누어 설명한다. 이 구분은 웹게임을 단순한 HTML 파일 생성 작업으로 보지 않는다는 점에서 의미가 있다.
+## 버전 지원표를 읽는 방법
 
-- **구현 스킬**: 게임 루프, 입력, 렌더링, 상태 관리 등 기본 구조를 만든다.
-- **게임 필 스킬**: 타격감, 화면 흔들림, 이펙트, 반응 지연 같은 플레이 감각을 다룬다.
-- **테스트 스킬**: 브라우저나 화면을 사람이 직접 보지 않아도 실행 여부와 오류를 검사한다.
+게임 엔진 API는 버전에 따라 바뀝니다. 이 저장소는 버전 지원표에 새 프로젝트를 위한 기준 버전을 명시하고, 2026년 11월 11일에 공식 릴리스 페이지를 기준으로 확인했다고 기록합니다.
 
-세 영역을 한 번에 요청하면 코드가 생성되더라도 무엇이 문제인지 분리하기 어렵다. 먼저 플레이 가능한 최소 루프를 만들고, 그다음 피드백을 추가하고, 마지막으로 반복 실행 가능한 테스트를 붙이는 흐름이 안정적이다.
+주요 기준은 다음과 같습니다.
+
+- Godot 4.7.2 stable
+- Unity 6.3 LTS / 6000.3
+- Unreal Engine 5.8.4 hotfix
+- Phaser 4.2.1
+- PixiJS 8.22.0
+- Three.js r187 / npm 0.187.0
+- Bevy 0.20.1
+- Ebitengine 2.10.6 / Go 1.25+
+- pygame-ce 2.5.8
+- LÖVE 11.5
+- Defold 1.14.1
+- Roblox rolling API / Luau 0.746
+
+이 버전은 기존 프로젝트에 강제로 적용하는 업그레이드 대상이 아니라 새 프로젝트의 작성 기준입니다. 기존 프로젝트는 `project.godot`, `package.json`, `Cargo.toml`, lockfile 등에서 선언한 버전을 유지해야 합니다.
 
 ```mermaid
-flowchart LR
-    A[기본 게임 루프] --> B[입력·충돌·상태]
-    B --> C[게임 필: 이펙트·카메라·사운드]
-    C --> D[브라우저 테스트와 오류 코드]
-    D --> E[수정·재실행 루프]
-    classDef coreTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef feelTone fill:#fde8c0,stroke:#b99b5c,color:#333
-    classDef testTone fill:#c0ecd3,stroke:#70a98b,color:#333
-    class A,B coreTone
-    class C feelTone
-    class D,E testTone
+flowchart TD
+    A[프로젝트 버전 읽기] --> B{기준 버전과 비교}
+    B -->|같거나 호환| C[해당 스킬 API 사용]
+    B -->|더 오래됨| D[낮은 버전 문서와 API 확인]
+    B -->|더 최신| E[중간 릴리스와 마이그레이션 문서 확인]
+    D --> F[실제 엔진 빌드 검증]
+    E --> F
+    C --> F
+
+    classDef input fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef decision fill:#FFF4E5,stroke:#D97706,color:#4A2500
+    classDef action fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef verify fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A input
+    class B decision
+    class C,D,E action
+    class F verify
 ```
 
-## 6. 설치는 전체 번들보다 프로젝트 단위가 낫다
+가장 중요한 규칙은 “버전을 먼저 읽는다”는 것입니다. 예를 들어 Godot 4 프로젝트에 Godot 3 문법을 섞거나, Bevy minor 버전이 다른 예제를 조합하면 코드가 맞지 않을 수 있습니다.
 
-공식 README는 다음 명령으로 설치를 시작하도록 안내한다.
+## 설치 방법
+
+가장 간단한 설치 방법은 Skills CLI를 사용하는 것입니다.
 
 ```bash
 npx skills add gamedev-skills/awesome-gamedev-agent-skills
 ```
 
-이 CLI는 사용 중인 코딩 에이전트를 감지하고 라우터와 스킬을 적절한 위치에 설치하는 방식이다. 특정 에이전트만 대상으로 하거나, 먼저 목록만 확인하거나, 필요한 스킬만 선택하는 옵션도 제공된다. Claude Code에서는 라우터와 엔진별 번들을 플러그인 형태로 설치하는 대안도 안내한다.
+전체를 설치하기 전에 목록을 확인하려면 `--list`를 사용할 수 있고, 모든 프로젝트에 전역 설치하려면 `-g`, 특정 에이전트를 대상으로 하려면 `-a <agent>`를 사용할 수 있습니다.
 
-처음부터 모든 스킬을 전역으로 설치하는 것이 항상 좋은 선택은 아니다. 공식 README는 스킬 설명이 너무 많아지면 에이전트의 목록 예산을 넘어서 선택 정확도가 떨어질 수 있다고 경고한다. 따라서 다음 순서가 현실적이다.
+Claude Code에서는 별도의 플러그인 방식도 제공합니다.
 
-1. 새 프로젝트에서는 라우터와 사용하는 엔진 번들만 설치한다.
-2. 특정 장르나 시스템을 만들 때 관련 스킬을 추가한다.
-3. 여러 프로젝트에서 공통으로 쓸 규칙만 전역 설치한다.
-4. 에이전트가 선택한 스킬과 실제 적용 결과를 확인한다.
+```bash
+claude plugin marketplace add gamedev-skills/awesome-gamedev-agent-skills
+claude plugin install gamedev@awesome-gamedev-agent-skills
+```
 
-설치 전에는 Node.js 요구 버전도 확인해야 한다. 공식 README 기준 CLI에는 Node.js 22.20 이상이 필요하다고 안내되어 있으며, 실제 설치 시점의 README와 CLI 오류 메시지를 우선해야 한다.
+한 엔진만 사용한다면 라우터와 해당 엔진 번들만 설치하는 편이 좋습니다.
 
-## 7. 저장소의 검증 결과는 유용하지만 적용 범위를 구분해야 한다
+```bash
+claude plugin install router@awesome-gamedev-agent-skills
+claude plugin install godot@awesome-gamedev-agent-skills
+```
 
-공식 README는 스킬이 공식 엔진 문서와 릴리스 정보를 바탕으로 작성되었고, 12개 엔진 중 10개는 실제 도구 체인에서 코드를 실행하거나 컴파일해 확인했다고 설명한다. 또 366개의 블라인드 테스트 프롬프트에서 스킬이 필요한 요청의 98.7%에 올바른 스킬이 로드되었다고 보고한다.
+에이전트가 모든 스킬의 설명을 목록으로 읽는 방식이라면, 너무 많은 스킬을 설치할 때 설명이 잘릴 수 있습니다. 저장소는 Claude Code의 스킬 목록 예산을 고려해 필요한 번들만 설치하거나 목록 예산을 조정하라고 안내합니다.
 
-이 수치는 프로젝트의 품질을 판단하는 참고 자료지만, 특정 게임 프로젝트의 성공을 보장하는 벤치마크는 아니다. 다음 요소는 사용자의 환경에서 다시 검증해야 한다.
+## 아트 제작 스킬이 다른 점
 
-- 설치한 엔진 버전과 저장소가 가정한 엔진 버전이 같은가?
-- 사용하는 플랫폼과 그래픽 API가 예제의 조건과 같은가?
-- 프로젝트의 기존 폴더 구조와 코딩 규칙을 스킬이 이해하는가?
-- 에이전트가 실행할 수 있는 테스트와 CI 환경이 준비되어 있는가?
-- 생성된 코드가 실제 플레이 경험과 성능 목표를 만족하는가?
+`create-game-assets`는 단순히 이미지 하나를 생성하는 스킬이 아닙니다. 시각적 목표를 정하고, 플레이어·적·타일·아이콘이 하나의 스타일을 공유하도록 에셋 패밀리를 만들고, 결과를 게임 안에서 확인하는 흐름을 포함합니다.
 
-특히 README에는 현재 확인된 엔진 버전도 함께 적혀 있으므로, 장기 프로젝트에서는 스킬 저장소 업데이트 때마다 버전 지원 범위와 변경 이력을 확인하는 편이 안전하다.
+```mermaid
+flowchart LR
+    A[아트 방향 정의] --> B[스타일 가이드]
+    B --> C[캐릭터·적·타일·아이콘 패밀리]
+    C --> D[엔진 임포터 적용]
+    D --> E[게임 안에서 시각 QA]
+    E --> F[라이선스와 출처 기록]
 
-## 8. 실제 프로젝트에 적용하는 요청 순서
+    classDef plan fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef create fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef check fill:#FFF4E5,stroke:#D97706,color:#4A2500
+    classDef done fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A,B plan
+    class C,D create
+    class E check
+    class F done
+```
 
-AI 에이전트에게 한 번에 “게임을 만들어 달라”고 요청하는 것보다, 라우터가 선택할 수 있는 정보를 단계적으로 제공하는 편이 좋다.
+이 방식은 생성 AI의 결과가 각각 예쁘지만 서로 어울리지 않는 문제를 줄입니다. 게임 에셋은 개별 이미지의 품질보다 한 화면에 함께 놓였을 때의 일관성이 중요하기 때문입니다.
+
+## 평가 결과를 어떻게 해석할 것인가
+
+저장소의 평가 결과는 366개의 프롬프트를 사용한 모델 판단 평가입니다. 237개는 스킬을 선택해야 하는 요청, 79개는 근접 오탐 요청, 30개는 2~3개 조합 요청, 20개는 스킬이 필요 없는 요청으로 구성되었습니다.
+
+README가 인용하는 대표 수치는 다음과 같습니다.
+
+- Opus 5.5의 v2 설명 기준 “should trigger” 정확도: 98.7%
+- Haiku 5.5의 v2 설명 기준 “should trigger” 정확도: 97.9%
+- 366개 blind test에서 필요한 스킬이 올바르게 로드된 비율: 98.7%
+
+다만 이 결과는 실제 사용자 연구가 아니라 모델이 판단한 한 번의 평가입니다. 저장소도 평가 결과가 모델 판단이며, 프롬프트를 한 에이전트가 작성했고, 각 셀은 한 번 실행됐다는 한계를 명시합니다.
+
+또한 Unity Editor, Unreal Editor, Roblox Studio, Godot C# 빌드는 평가에서 실행하지 않았다고 기록되어 있습니다. 따라서 수치를 모든 개발 환경의 품질 보증으로 해석하기보다, 라우터 설명과 스킬 경계가 어느 정도 작동하는지 보는 참고 자료로 받아들이는 것이 좋습니다.
+
+## 실제 프로젝트에 적용하는 순서
+
+새 프로젝트에 이 저장소를 적용할 때는 전체 설치와 전체 엔진 검증을 한꺼번에 시도하지 않는 편이 좋습니다.
+
+1. 프로젝트의 엔진과 버전을 먼저 확인합니다.
+2. `--list`로 설치할 스킬 목록을 확인합니다.
+3. 라우터와 현재 엔진 번들, 필요한 분야 스킬만 설치합니다.
+4. 작은 작업 하나를 요청해 선택된 스킬을 확인합니다.
+5. 에이전트가 작성한 코드를 실제 엔진 빌드나 headless 테스트로 검증합니다.
+6. 장르나 배포 작업으로 확장할 때만 추가 스킬을 설치합니다.
 
 ```mermaid
 flowchart TD
-    A[엔진과 플랫폼 명시] --> B[핵심 장르와 플레이어 행동 명시]
-    B --> C[이번 작업의 범위 한정]
-    C --> D[기존 파일과 규칙 확인 요청]
-    D --> E[구현 후 실행 가능한 검사 요청]
-    E --> F[선택된 스킬과 변경 파일 검토]
-    F --> G[다음 작업으로 이동]
-    classDef planTone fill:#c5dcef,stroke:#6d90ad,color:#333
-    classDef implementTone fill:#e0c8ef,stroke:#a57ebd,color:#333
-    classDef verifyTone fill:#c0ecd3,stroke:#70a98b,color:#333
-    class A,B,C,D planTone
-    class E implementTone
-    class F,G verifyTone
+    A[기존 프로젝트 열기] --> B[엔진·버전 감지]
+    B --> C[라우터 + 엔진 스킬 설치]
+    C --> D[작은 기능 요청]
+    D --> E[선택된 스킬과 코드 검토]
+    E --> F[실제 빌드·테스트]
+    F --> G{다음 관심사?}
+    G -->|UI·AI·저장·최적화| H[분야 스킬 추가]
+    G -->|장르·배포| I[장르·워크플로 스킬 추가]
+    H --> D
+    I --> D
+
+    classDef project fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef setup fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef verify fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    classDef expand fill:#FFF4E5,stroke:#D97706,color:#4A2500
+    class A,B project
+    class C,D setup
+    class E,F verify
+    class G,H,I expand
 ```
-
-예를 들어 다음처럼 요청할 수 있다.
-
-```text
-Godot 4 프로젝트에서 기존 Player 씬과 입력 맵을 유지한 채 이중 점프를 추가해 줘.
-먼저 관련 스킬을 선택하고, 수정할 파일과 상태 전환 규칙을 설명해.
-구현 후 화면 없이 실행할 수 있는 검사와 실패 시 종료 코드를 포함해 검증해 줘.
-```
-
-이 요청은 엔진, 기존 제약, 기능 범위, 검증 요구를 한 번에 전달한다. 라우터는 엔진·플랫폼·게임플레이 관련 스킬을 선택할 수 있고, 에이전트는 구현 전에 변경 범위를 설명할 수 있다.
 
 ## 핵심 요약
 
-- Awesome Gamedev Agent Skills는 게임 개발용 79개 스킬과 라우터를 제공한다.
-- 공식 README 기준 Godot, Unity, Unreal 등 12개 엔진을 지원한다.
-- 라우터는 프로젝트 엔진과 자연어 작업 요청을 바탕으로 필요한 스킬을 소수 선택한다.
-- 스킬은 `SKILL.md` 형태의 작업별 플레이북이며 구현 규칙과 완료 검사를 포함한다.
-- Godot 이동, Unity 인벤토리, 웹게임 테스트처럼 엔진 지식과 장르·작업 지식을 조합할 수 있다.
-- 전체 번들을 무조건 설치하기보다 라우터와 현재 프로젝트의 엔진·작업 스킬부터 설치하는 편이 관리에 유리하다.
-- 저장소의 테스트 수치와 엔진 버전은 참고 자료이며, 실제 프로젝트 환경에서 다시 검증해야 한다.
+1. `awesome-gamedev-agent-skills`는 12개 엔진을 대상으로 79개 게임 개발 스킬과 라우터를 제공합니다.
+2. 프로젝트 파일에서 엔진과 버전을 감지하고, 요청에서 분야·장르·워크플로를 분류합니다.
+3. 엔진 기초, 공통 분야, 장르, 배포 작업을 조합하되 현재 요청에 필요한 최소 스킬만 읽도록 설계되었습니다.
+4. Godot·Unity·Unreal·Three.js·Bevy·Roblox 등 엔진별 API와 공통 게임 설계 지식을 분리합니다.
+5. 버전 지원표는 새 프로젝트 기준이며 기존 프로젝트의 버전을 강제로 변경하지 않습니다.
+6. 평가 결과는 유망하지만 모델 판단 기반의 제한된 실험이므로 실제 엔진 빌드와 테스트를 대체하지 않습니다.
+7. 전체 스킬을 무조건 설치하기보다 라우터와 현재 엔진 번들부터 설치하는 것이 컨텍스트 관리에 유리합니다.
 
 ## 결론
 
-게임 개발 AI 에이전트의 문제는 스킬이 부족해서만 생기지 않는다. 스킬이 많아질수록 현재 작업에 어떤 지침을 적용할지 결정하는 선택 계층이 중요해진다. Awesome Gamedev Agent Skills는 이 선택을 라우터로 분리하고, 엔진·장르·작업별 플레이북을 필요한 순간에 로드하는 구조를 제안한다.
+게임 개발용 AI 에이전트에서 중요한 것은 스킬의 개수만이 아닙니다. 현재 프로젝트가 어떤 엔진과 버전을 사용하는지, 요청이 어떤 분야와 장르에 속하는지, 어떤 지식이 실제 코드 작성 전에 필요한지를 정확하게 선택하는 것이 더 중요합니다.
 
-이 구조를 도입할 때의 핵심은 79개를 모두 외우거나 설치하는 것이 아니다. 프로젝트의 엔진과 첫 번째 병목을 명확히 적고, 라우터가 고른 스킬을 확인하며, 구현 결과를 실제 엔진과 테스트에서 검증하는 것이다. 그러면 AI에게 게임 제작을 맡기는 과정이 무작위 코드 생성보다 재현 가능한 개발 워크플로에 가까워진다.
+`awesome-gamedev-agent-skills`는 이 선택 과정을 라우터로 분리하고, 엔진 API와 공통 게임 개발 개념을 조합 가능한 작은 문서로 나눕니다. 덕분에 Godot 프로젝트에는 Godot 문법과 씬 규칙을, Three.js 프로젝트에는 장면·GLB·재질 규칙을, Roblox 프로젝트에는 Luau·네트워킹·DataStore 규칙을 선택적으로 불러올 수 있습니다.
+
+처음 도입한다면 모든 스킬을 한꺼번에 설치하기보다 자신의 엔진과 작은 기능 하나를 기준으로 시작하는 것이 좋습니다. 그 기능이 실제 엔진에서 빌드되고 플레이되는지 확인한 뒤 UI, AI, 저장, 최적화, 장르, 배포 스킬을 단계적으로 추가하면 컨텍스트가 커져도 작업 방향을 잃지 않는 AI 게임 개발 환경을 만들 수 있습니다.
