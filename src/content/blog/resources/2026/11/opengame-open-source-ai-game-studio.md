@@ -1,7 +1,8 @@
 ---
 title: "OpenGame: 로컬 AI 에이전트를 오픈소스 게임 스튜디오로 바꾸는 프로젝트"
-description: "OpenGame의 25개 플레이 가능한 템플릿, 22개 로컬 에이전트, MCP 게임 도구, 자동 QA와 배포 파이프라인을 실제 저장소 기준으로 살펴봅니다."
+description: "OpenGame의 25개 플레이 가능한 템플릿, 22개 로컬 에이전트, OpenDesign 커널 v2, MCP 게임 도구, 자동 QA와 배포 파이프라인을 최신 저장소 기준으로 살펴봅니다."
 pubDate: 2026-11-28
+updatedDate: 2026-12-01
 category: resources
 tags: ["AI 게임 개발", "게임 개발 도구", "MCP", "Three.js", "오픈소스"]
 heroImage: "./opengame-open-source-ai-game-studio-hero.png"
@@ -15,6 +16,8 @@ AI에게 게임을 만들어 달라고 요청하는 도구는 많지만, 실제 
 `nexu-io/opengame`은 이 과정을 하나의 로컬 게임 스튜디오로 묶으려는 오픈소스 프로젝트입니다. README는 OpenGame을 “Super Game Agent”라고 소개하며, Claude Code·Codex·DeepSeek·Gemini CLI 같은 로컬 에이전트를 게임 제작 워크플로에 연결합니다.
 
 이 저장소는 단순한 프롬프트 모음이나 게임 샘플 모음과는 다릅니다. 25개의 플레이 가능한 템플릿, 22개 로컬 에이전트 연결, `openmotion_game_*` MCP 도구, 결정론적 시뮬레이션, headless Chrome 플레이테스트, 커버 캡처와 트레일러 생성까지 게임 제작의 앞뒤 단계를 함께 다룹니다.
+
+이 글은 2026년 12월 1일 저장소의 최신 `main` 브랜치를 다시 확인해 갱신했습니다. 최신 문서에는 기존 Game Studio 도구를 유지하면서도 OpenDesign의 통합 커널 v2와 `opendesign_*` Skill을 선택할 수 있는 경로가 추가되어 있습니다.
 
 <!--more-->
 
@@ -139,6 +142,31 @@ flowchart LR
 
 OpenGame은 `openmotion_game_*` 네임스페이스로 12개의 전용 게임 MCP 도구를 제공합니다.
 
+다만 최신 MCP 계약 문서는 전체 공개 이름을 38개로 설명합니다. 이 숫자에는 12개 Game Studio 도구뿐 아니라 공통 capability·asset 도구, 프로젝트·워크스페이스 도구, 영상 호환 이름과 Design Studio 도구가 함께 포함됩니다. 즉 “게임 전용 도구 12개”와 “OpenMotion 계열 전체 공개 MCP 이름 38개”는 서로 다른 집계입니다.
+
+또한 최신 설정 가이드는 통합 OpenDesign 커널 v2를 선택할 수 있다고 안내합니다. 이 모드에서는 단일 `opendesign` Skill과 `opendesign_discover`로 Game·Design·Motion·Media Studio의 기능을 검색하고, 기존 `openmotion_*` 이름은 호환성을 위해 서버에서 계속 받아들입니다.
+
+```mermaid
+flowchart TD
+    A[로컬 에이전트] --> B{MCP 커널 선택}
+    B -->|기본·레거시| C[openmotion_game_*<br>12개 게임 도구]
+    B -->|OpenDesign v2| D[opendesign_*<br>통합 capability 검색]
+    D --> E[Game Studio]
+    D --> F[Design·Motion·Media Studio]
+    C --> E
+
+    classDef agent fill:#E8F1FF,stroke:#4B78B8,color:#172B4D
+    classDef choice fill:#FFF4E5,stroke:#D97706,color:#4A2500
+    classDef legacy fill:#FDECEF,stroke:#C2416C,color:#4A1728
+    classDef unified fill:#F3E8FF,stroke:#8B5CF6,color:#2E1065
+    classDef studio fill:#E8F8F0,stroke:#3C9A6E,color:#123524
+    class A agent
+    class B choice
+    class C legacy
+    class D unified
+    class E,F studio
+```
+
 | 도구 | 역할 |
 |---|---|
 | `openmotion_game_create` | 2D, 3D, 9:16 플레이어블 광고 형태의 게임 초안 생성 |
@@ -199,12 +227,16 @@ flowchart TD
 설정 가이드 기준으로 필요한 환경은 Git, Git LFS, npm, Node.js 22.18.0 이상입니다. 자동 스크린샷과 플레이테스트에는 Chrome 또는 Chromium이 필요하고, 트레일러 제작에는 FFmpeg와 ffprobe가 추가로 필요합니다.
 
 ```sh
+npx --yes skills@1.9.0 add https://github.com/nexu-io/opengame/tree/skills --skill opengame --global --agent AGENT --copy --yes
+
 git -c filter.lfs.process= -c filter.lfs.smudge= -c filter.lfs.required=false clone --depth 1 --single-branch --branch main https://github.com/nexu-io/opengame.git
 cd opengame
 git lfs install --local --skip-smudge
 npm ci --include=optional
 npm run build:studio
 ```
+
+통합 커널 v2를 사용할 때는 `opengame` 대신 `opendesign` Skill을 설치하고 MCP 환경에 `OPENDESIGN_MCP_KERNEL=v2`를 설정합니다. 새 설치에서는 선택한 에이전트에 맞는 `--agent` 값을 지정해야 하며, Codex는 `codex`, Claude Code는 `claude-code`, 전용 대상이 없는 호스트는 `universal`을 사용할 수 있습니다.
 
 게임 데이터는 Git 체크아웃 바깥에 별도 디렉터리로 두는 것이 권장됩니다.
 
@@ -230,14 +262,15 @@ npm start
         "/absolute/path/to/opengame/mcp.ts"
       ],
       "env": {
-        "MOTION_DATA_DIR": "/absolute/path/to/.opengame/workspace"
+        "MOTION_DATA_DIR": "/absolute/path/to/.opengame/workspace",
+        "OPENDESIGN_MCP_KERNEL": "v2"
       }
     }
   }
 }
 ```
 
-Game Studio와 MCP 프로세스가 같은 `MOTION_DATA_DIR`을 사용해야 합니다. 서로 다른 데이터 디렉터리를 바라보면 스튜디오에서는 보이는 게임을 에이전트가 찾지 못하거나, 에이전트가 만든 초안을 스튜디오에서 볼 수 없는 문제가 생깁니다.
+Game Studio와 MCP 프로세스가 같은 `MOTION_DATA_DIR`을 사용해야 합니다. 서로 다른 데이터 디렉터리를 바라보면 스튜디오에서는 보이는 게임을 에이전트가 찾지 못하거나, 에이전트가 만든 초안을 스튜디오에서 볼 수 없는 문제가 생깁니다. v2에서는 연결 직후 `opendesign_discover`로 workspace 대상의 capability를 확인하고, 레거시 모드에서는 `openmotion_game_get`으로 의도한 draft를 읽는 방식으로 연결을 검증합니다.
 
 설정 파일을 저장하는 것만으로 연결이 끝난 것은 아닙니다. 클라이언트에서 MCP를 새로고침한 뒤 `openmotion_game_get`으로 실제 게임 ID를 읽어 연결 상태를 확인해야 합니다.
 
@@ -250,7 +283,7 @@ OpenGame의 README는 에이전트와 API 키를 직접 선택하는 구조를 �
 
 게임 코드뿐 아니라 이미지, 음악, 음성, 효과음, Three.js 3D를 연결하는 멀티모달 게이트웨이도 포함되어 있습니다. 다만 외부 생성 서비스와 웹 공유 기능은 제공자 계정이나 인증이 필요한 선택적 기능입니다.
 
-README에는 로컬 Game Studio 카탈로그, WeChat Mini Games, Douyin Mini Games, TikTok, Xiaohongshu Mini-Tools, itch.io, Poki, CrazyGames 등의 확장 경로가 언급됩니다.
+README에는 로컬 Game Studio 카탈로그, WeChat·Douyin·QQ Mini Games, Xiaohongshu, Telegram, itch.io, TapTap 등의 8개 게임 플랫폼과 AppLovin·Google Ads·Unity·Meta·TikTok/Pangle·Mintegral·Moloco·Liftoff·MRAID 등 9개 플레이어블 광고 네트워크가 언급됩니다. 일부 플랫폼은 자동 패키징이 아니라 공식 CLI나 개발자 콘솔을 거치는 안내형 흐름입니다.
 
 로컬 게시와 공개 웹 공유는 서로 다릅니다. `openmotion_game_publish`는 로컬 워크스페이스 카탈로그에 게임을 게시하고, 공개 공유는 별도의 `openmotion_assets_use` 작업으로 정적 스냅샷을 생성하는 흐름입니다. 로컬호스트 주소는 게임을 실행하는 컴퓨터에서만 접근할 수 있습니다.
 
@@ -266,7 +299,7 @@ README에는 로컬 Game Studio 카탈로그, WeChat Mini Games, Douyin Mini Gam
 
 1. OpenGame은 로컬 AI 에이전트를 게임 제작 워크플로에 연결하는 오픈소스 게임 스튜디오입니다.
 2. 25개의 플레이 가능한 템플릿을 Remix하거나 Re-style해 새로운 게임의 출발점으로 사용할 수 있습니다.
-3. 22개 로컬 에이전트와 `openmotion_game_*` MCP 도구를 통해 생성·조회·수정·검증·플레이테스트·게시를 연결합니다.
+3. 22개 로컬 에이전트와 12개 전용 게임 MCP 도구를 연결하며, 최신 OpenDesign 커널 v2에서는 전체 38개 공개 MCP 이름을 통합 검색할 수 있습니다.
 4. `validate`, 결정론적 시뮬레이션, headless Chrome 플레이테스트가 생성된 코드와 실제 플레이 가능성을 분리해 검증합니다.
 5. 커버 캡처, 게임플레이 트레일러, 로컬 카탈로그 게시와 플랫폼별 공유 경로까지 고려합니다.
 6. Apache-2.0 저장소라도 포함된 외부 에셋과 라이브러리의 라이선스는 별도로 확인해야 합니다.
