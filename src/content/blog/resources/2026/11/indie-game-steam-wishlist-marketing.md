@@ -10,10 +10,10 @@ tags:
   - wishlist
   - playtesting
 source: 'https://youtube.com/shorts/e7FLpmUq_1A?si=P6coFrcf-VuPX9g6'
-heroImage: './indie-game-steam-wishlist-marketing-hero.png'
+heroImage: './indie-game-steam-wishlist-marketing-hero.webp'
 ---
 
-![개발 로그와 데모에서 Steam 위시리스트로 이어지는 인디 게임 홍보 퍼널](./indie-game-steam-wishlist-marketing-hero.png)
+![개발 로그와 데모에서 Steam 위시리스트로 이어지는 인디 게임 홍보 퍼널](./indie-game-steam-wishlist-marketing-hero.webp)
 
 Steam에 게임을 출시할 때 “좋은 게임을 만들면 알아서 발견될 것”이라고 기대하기는 어렵다. 영상은 최근 Steam에 게임이 많이 출시되고 AI로 빠르게 만든 게임까지 섞이면서 인디 게임이 묻히기 쉬워졌다고 말한다. 그래서 성공한 게임들이 출시 전부터 어떻게 위시리스트를 모았는지 사례를 따라가며 개발 로그, Shorts, itch.io, Reddit, 유튜버 연락, 데모와 Steam Next Fest를 소개한다.
 

@@ -4,11 +4,11 @@ description: "슈퍼 미트 보이, 바이오쇼크, 페르시아의 왕자, 데
 pubDate: 2026-12-01
 category: game-design
 tags: ["게임 디자인", "게임 난이도", "게임 밸런스", "플레이어 경험", "로그라이크"]
-heroImage: "./death-penalty-retry-motivation-game-design-hero.png"
+heroImage: "./death-penalty-retry-motivation-game-design-hero.webp"
 source: "https://youtu.be/-raUzBDmut0?si=LcDNL8A1P5j2_AkS"
 ---
 
-![죽음의 페널티와 재도전 동기를 비교하는 게임 디자인 대표 이미지](./death-penalty-retry-motivation-game-design-hero.png)
+![죽음의 페널티와 재도전 동기를 비교하는 게임 디자인 대표 이미지](./death-penalty-retry-motivation-game-design-hero.webp)
 
 같은 게임 오버라도 어떤 게임에서는 바로 다시 시작하고, 어떤 게임에서는 게임을 종료합니다. 차이는 죽음의 연출보다 죽은 뒤 플레이어가 잃는 것과 다시 얻는 것에 있습니다.
 

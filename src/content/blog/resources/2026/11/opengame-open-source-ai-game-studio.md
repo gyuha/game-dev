@@ -5,11 +5,11 @@ pubDate: 2026-11-28
 updatedDate: 2026-12-01
 category: resources
 tags: ["AI 게임 개발", "게임 개발 도구", "MCP", "Three.js", "오픈소스"]
-heroImage: "./opengame-open-source-ai-game-studio-hero.png"
+heroImage: "./opengame-open-source-ai-game-studio-hero.webp"
 source: "https://github.com/nexu-io/opengame"
 ---
 
-![여러 로컬 AI 에이전트와 게임 템플릿을 연결하는 OpenGame 오픈소스 게임 스튜디오 대표 이미지](./opengame-open-source-ai-game-studio-hero.png)
+![여러 로컬 AI 에이전트와 게임 템플릿을 연결하는 OpenGame 오픈소스 게임 스튜디오 대표 이미지](./opengame-open-source-ai-game-studio-hero.webp)
 
 AI에게 게임을 만들어 달라고 요청하는 도구는 많지만, 실제 게임 개발에는 코드 생성 외에도 템플릿 선택, 에셋 관리, 플레이테스트, 밸런스 검증, 커버 이미지, 트레일러, 배포가 필요합니다.
 

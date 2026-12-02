@@ -11,10 +11,10 @@ tags:
   - ai-tools
   - game-assets
 source: 'https://www.threads.com/share/BBX_z9TEvy'
-heroImage: './mesh-avatar-studio-one-image-to-2d-avatar-hero.png'
+heroImage: './mesh-avatar-studio-one-image-to-2d-avatar-hero.webp'
 ---
 
-![한 장의 일러스트가 레이어와 메시 변형을 거쳐 움직이는 2D 아바타가 되는 과정](./mesh-avatar-studio-one-image-to-2d-avatar-hero.png)
+![한 장의 일러스트가 레이어와 메시 변형을 거쳐 움직이는 2D 아바타가 되는 과정](./mesh-avatar-studio-one-image-to-2d-avatar-hero.webp)
 
 2D 캐릭터를 방송용 아바타나 게임 캐릭터로 움직이려면 눈·입·머리카락·몸의 움직임을 각각 준비해야 한다. 전통적인 방식에서는 일러스트를 여러 파츠로 나누고, 리깅하고, 표정과 물리를 조정하는 작업이 필요하다.
 

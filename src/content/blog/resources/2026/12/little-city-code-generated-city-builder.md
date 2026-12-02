@@ -4,11 +4,11 @@ description: "Threads에서 소개된 Little City를 실제 GitHub 저장소 기
 pubDate: 2026-12-02
 category: resources
 tags: ["오픈소스", "Three.js", "TypeScript", "도시 건설", "절차적 생성", "게임 디자인"]
-heroImage: "./little-city-code-generated-city-builder-hero.png"
+heroImage: "./little-city-code-generated-city-builder-hero.webp"
 source: "https://www.threads.com/share/BATP0j9MGU"
 ---
 
-![블록 배치로 코드 생성 도시가 자라나는 Little City 대표 이미지](./little-city-code-generated-city-builder-hero.png)
+![블록 배치로 코드 생성 도시가 자라나는 Little City 대표 이미지](./little-city-code-generated-city-builder-hero.webp)
 
 작은 블록 몇 개를 놓았을 뿐인데 주변 구조에 맞춰 집과 탑이 생기고, 길이 연결되고, 주민이 마을 안을 걸어 다닌다면 도시 건설 게임의 진입 장벽은 크게 낮아집니다.
 

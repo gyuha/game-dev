@@ -11,10 +11,10 @@ tags:
   - open-world
   - optimization
 source: 'https://youtu.be/2d8OsrPQU1U?si=8-BKMVYjWap1zfFn'
-heroImage: './blackspace-engine-real-time-rendering-analysis-hero.png'
+heroImage: './blackspace-engine-real-time-rendering-analysis-hero.webp'
 ---
 
-![안개와 강, 숲, 실시간 조명, 월드 스트리밍을 한 장면에서 처리하는 게임 엔진](./blackspace-engine-real-time-rendering-analysis-hero.png)
+![안개와 강, 숲, 실시간 조명, 월드 스트리밍을 한 장면에서 처리하는 게임 엔진](./blackspace-engine-real-time-rendering-analysis-hero.webp)
 
 오픈월드 게임의 그래픽을 볼 때 “이 장면을 전부 실시간으로 계산하고 있을까?”라는 질문이 생긴다. 안개는 캐릭터의 움직임에 반응하고, 강물은 바위에 부딪혀 방향을 바꾸며, 수백 미터 떨어진 숲까지 바람에 흔들린다. 실내에서는 시간대와 횃불에 따라 간접광이 달라지고, 멀리 있는 풍경도 하나의 세계처럼 이어진다.
 

@@ -10,10 +10,10 @@ tags:
   - playtesting
   - early-access
 source: 'https://youtube.com/shorts/ybOsF6Uakzs?si=KFxFd8DdgI4b_m4b'
-heroImage: './dopamine-driven-development-indie-game-loop-hero.png'
+heroImage: './dopamine-driven-development-indie-game-loop-hero.webp'
 ---
 
-![인디 게임의 핵심 재미를 프로토타입과 플레이어 피드백으로 검증하는 반복 루프](./dopamine-driven-development-indie-game-loop-hero.png)
+![인디 게임의 핵심 재미를 프로토타입과 플레이어 피드백으로 검증하는 반복 루프](./dopamine-driven-development-indie-game-loop-hero.webp)
 
 인디 게임을 만들 때 가장 위험한 상황은 수개월 동안 콘텐츠를 만든 뒤에야 핵심 플레이가 재미없는 것을 발견하는 것이다. 짧은 YouTube Shorts 영상은 이 문제를 자극적인 표현으로 압축한다. 먼저 플레이어가 반응할 만한 “도파민 포인트”를 찾고, 빠르게 프로토타입과 데모를 만든 다음, 반응이 좋지 않으면 버리고 다시 시도하자는 내용이다.
 

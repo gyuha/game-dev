@@ -21,10 +21,11 @@
 ## Post hero images
 - Every new post must have one representative hero image generated from the post's actual topic and content. Do not reuse a generic image or the source site's thumbnail when a content-specific image can be made.
 - Use the built-in `image_gen` tool by default. Create a polished raster image suitable for a blog hero, normally in a wide 16:9 composition, with no text, logo, watermark, or fabricated UI unless the post specifically requires it.
-- Save the final image beside the post as `src/content/blog/<category>/<year>/<month>/<slug>-hero.png` (or another stable raster extension), and keep the image in the repository as a content asset. Send any generated project file to the user using the configured file-delivery command.
-- Set the schema field `heroImage` to the relative asset path, for example `heroImage: './my-post-hero.png'`. Do not use only `heroImageUrl` for newly generated project artwork.
-- Display the image at the very top of the Markdown body, immediately after the frontmatter and before the introduction, using a relative Markdown image with meaningful alt text: `![대표 이미지 설명](./my-post-hero.png)`.
-- The image prompt must reflect the post's subject, audience, and visual tone. Inspect the generated result before keeping it, and regenerate or revise it if the subject, composition, or readability does not match the article.
+- Before saving the project asset, resize the final image so its width is no greater than 1280px while preserving its aspect ratio; do not upscale images that are already smaller.
+- Convert the final image to WebP and save it beside the post as `src/content/blog/<category>/<year>/<month>/<slug>-hero.webp`. Do not keep newly generated PNG/JPEG files as the post's hero asset. Send any generated project file to the user using the configured file-delivery command.
+- Set the schema field `heroImage` to the relative WebP asset path, for example `heroImage: './my-post-hero.webp'`. Do not use only `heroImageUrl` for newly generated project artwork.
+- Display the image at the very top of the Markdown body, immediately after the frontmatter and before the introduction, using a relative Markdown image with meaningful alt text: `![대표 이미지 설명](./my-post-hero.webp)`.
+- The image prompt must reflect the post's subject, audience, and visual tone. Inspect the final resized WebP before keeping it, and regenerate or revise it if the subject, composition, readability, dimensions, or file format does not match the article.
 - When updating an existing post, preserve its current image unless the user explicitly asks for a replacement. If a post has no hero image and is being materially revised, add one following this workflow.
 
 ## Source changes

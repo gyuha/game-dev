@@ -10,10 +10,10 @@ tags:
   - retention
   - marketing
 source: 'https://youtu.be/8xgK_648AM8?si=1SyCW8Dg33gn-Wem'
-heroImage: './slotbound-indie-game-success-formula-hero.png'
+heroImage: './slotbound-indie-game-success-formula-hero.webp'
 ---
 
-![슬롯 결과가 유닛 진화와 전투, 성장 트리, 무료 데모 확산으로 이어지는 인디 게임 설계 구조](./slotbound-indie-game-success-formula-hero.png)
+![슬롯 결과가 유닛 진화와 전투, 성장 트리, 무료 데모 확산으로 이어지는 인디 게임 설계 구조](./slotbound-indie-game-success-formula-hero.webp)
 
 인디 게임이 출시 초기에 빠르게 주목받는 이유를 단순히 운이나 광고 예산으로 설명하기는 어렵다. 플레이어가 한눈에 이해할 수 있는 핵심 규칙, 반복하고 싶은 짧은 보상 루프, 다른 사람에게 직접 보여 줄 수 있는 데모가 함께 맞물려야 한다.
 

@@ -10,10 +10,10 @@ tags:
   - combat-design
   - player-agency
 source: 'https://youtube.com/shorts/vdbjOLEMQSg?si=dluOQg_SW4FqMLWz'
-heroImage: './input-output-randomness-game-design-hero.png'
+heroImage: './input-output-randomness-game-design-hero.webp'
 ---
 
-![선택할 수 있는 카드 랜덤과 행동 후 결과가 정해지는 전투 랜덤의 대비](./input-output-randomness-game-design-hero.png)
+![선택할 수 있는 카드 랜덤과 행동 후 결과가 정해지는 전투 랜덤의 대비](./input-output-randomness-game-design-hero.webp)
 
 게임 속 랜덤은 모두 같은 방식으로 작동하지 않는다. 카드가 무작위로 등장하더라도 플레이어가 그중 하나를 고를 수 있다면 전략을 세울 여지가 남는다. 반대로 플레이어가 공격할지 말지 결정한 뒤 주사위가 치명타를 굴려 즉사시킨다면, 결과를 받아들이는 경험은 전혀 다르다.
 

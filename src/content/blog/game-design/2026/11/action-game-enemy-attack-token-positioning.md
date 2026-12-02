@@ -10,10 +10,10 @@ tags:
   - difficulty
   - game-feel
 source: 'https://youtube.com/shorts/TEWkHJoN8EU?si=WCayH1Ge6um3UBEo'
-heroImage: './action-game-enemy-attack-token-positioning-hero.png'
+heroImage: './action-game-enemy-attack-token-positioning-hero.webp'
 ---
 
-![공격 토큰과 포위 자리로 공정한 전투를 만드는 액션 게임 전투 장면](./action-game-enemy-attack-token-positioning-hero.png)
+![공격 토큰과 포위 자리로 공정한 전투를 만드는 액션 게임 전투 장면](./action-game-enemy-attack-token-positioning-hero.webp)
 
 액션 게임을 하다 보면 적 여러 명에게 둘러싸였는데도 실제로는 한두 명만 차례로 공격하는 장면을 자주 볼 수 있다. 적들이 공격할 능력이 없어서가 아니라, **모든 적이 동시에 공격하면 플레이어의 판단과 회피가 의미 없어지기 때문**이다.
 

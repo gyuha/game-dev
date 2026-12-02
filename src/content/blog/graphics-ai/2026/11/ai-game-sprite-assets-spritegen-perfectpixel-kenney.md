@@ -10,10 +10,10 @@ tags:
   - game-assets
   - workflow
 source: 'https://youtube.com/shorts/MOcUPkbjzDI?si=a12de6AwzDyzYUgP'
-heroImage: './ai-game-sprite-assets-spritegen-perfectpixel-kenney-hero.png'
+heroImage: './ai-game-sprite-assets-spritegen-perfectpixel-kenney-hero.webp'
 ---
 
-![스프라이트 시트와 모듈형 게임 에셋을 준비하는 인디 게임 개발 작업 공간](./ai-game-sprite-assets-spritegen-perfectpixel-kenney-hero.png)
+![스프라이트 시트와 모듈형 게임 에셋을 준비하는 인디 게임 개발 작업 공간](./ai-game-sprite-assets-spritegen-perfectpixel-kenney-hero.webp)
 
 AI 모델이 게임 코드를 빠르게 작성해 주는 시대가 되었지만, 게임을 실행할 수 있는 코드와 게임처럼 보이는 결과물 사이에는 여전히 큰 간격이 있다. 캐릭터가 걷고 공격하는 각 프레임이 자연스럽게 이어져야 하고, 바닥·벽·장식물은 같은 시점과 색감으로 맞아야 한다.
 

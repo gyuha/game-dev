@@ -10,10 +10,10 @@ tags:
   - ai-game-dev
   - claude-code
 source: 'https://www.threads.com/share/_yunX6LJ7'
-heroImage: './spritecast-3d-guided-game-sprites-hero.png'
+heroImage: './spritecast-3d-guided-game-sprites-hero.webp'
 ---
 
-![3D 포즈와 카메라 가이드를 이용해 한 장의 캐릭터 그림을 8방향 스프라이트로 만드는 과정](./spritecast-3d-guided-game-sprites-hero.png)
+![3D 포즈와 카메라 가이드를 이용해 한 장의 캐릭터 그림을 8방향 스프라이트로 만드는 과정](./spritecast-3d-guided-game-sprites-hero.webp)
 
 2D 게임에서 캐릭터 한 명을 여러 방향으로 걷게 하려면 같은 캐릭터를 여러 각도와 여러 포즈로 반복해서 그려야 한다. AI 이미지 모델에 “이 캐릭터가 8방향으로 걷는 스프라이트를 만들어 달라”고 요청하는 방법도 있지만, 프레임마다 다리가 같은 쪽에 놓이거나 카메라 각도와 그림자가 달라지는 문제가 생긴다.
 

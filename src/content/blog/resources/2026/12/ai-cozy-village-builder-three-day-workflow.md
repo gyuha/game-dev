@@ -4,11 +4,11 @@ description: "Meng To가 소개한 3일 제작 코지 마을 건설 게임을 �
 pubDate: 2026-12-02
 category: resources
 tags: ["AI 게임 개발", "게임 프로토타이핑", "3D 게임", "게임 에셋", "게임 UI", "건설 시스템"]
-heroImage: "./ai-cozy-village-builder-three-day-workflow-hero.png"
+heroImage: "./ai-cozy-village-builder-three-day-workflow-hero.webp"
 source: "https://www.threads.com/share/_zhH0AmVW"
 ---
 
-![AI 도구와 제작 스킬로 만든 코지 마을 건설 게임 대표 이미지](./ai-cozy-village-builder-three-day-workflow-hero.png)
+![AI 도구와 제작 스킬로 만든 코지 마을 건설 게임 대표 이미지](./ai-cozy-village-builder-three-day-workflow-hero.webp)
 
 짧은 시간에 게임 프로토타입을 만든다는 말은 보통 코드 생성 속도만 떠올리게 합니다. 하지만 실제로 플레이 가능한 게임을 만들려면 건물의 충돌과 보행 경로, 자원과 농사, UI, 사운드, 건설 애니메이션까지 함께 맞아야 합니다.
 

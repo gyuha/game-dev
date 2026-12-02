@@ -4,11 +4,11 @@ description: "Amsterdam Canal Racer 사례와 원문 프롬프트를 바탕으�
 pubDate: 2026-11-28
 category: graphics-ai
 tags: ["Blender", "Three.js", "AI 게임 개발", "3D 게임", "GLB", "WebGL"]
-heroImage: "./blender-threejs-ai-3d-game-workflow-hero.png"
+heroImage: "./blender-threejs-ai-3d-game-workflow-hero.webp"
 source: "https://www.threads.com/share/_8MpWzQ_V"
 ---
 
-![Blender 와이어프레임에서 Three.js 암스테르담 운하 레이싱 게임으로 이어지는 제작 흐름 대표 이미지](./blender-threejs-ai-3d-game-workflow-hero.png)
+![Blender 와이어프레임에서 Three.js 암스테르담 운하 레이싱 게임으로 이어지는 제작 흐름 대표 이미지](./blender-threejs-ai-3d-game-workflow-hero.webp)
 
 AI에게 3D 게임을 만들어 달라고 요청할 때 가장 어려운 부분은 코드 한 파일을 생성하는 일이 아닙니다. 실제로 플레이할 수 있는 공간을 만들려면 레퍼런스 조사, 3D 모델링, 재질과 조명, 카메라와 조작, 충돌 판정, 게임 규칙, 브라우저 성능까지 함께 연결해야 합니다.
 

@@ -4,11 +4,11 @@ description: "Godot·Unity·Unreal·Three.js·Bevy·Roblox 등 12개 엔진을 �
 pubDate: 2026-11-29
 category: resources
 tags: ["AI 게임 개발", "게임 개발 도구", "코딩 에이전트", "Godot", "Unity", "Unreal Engine", "Three.js"]
-heroImage: "./awesome-gamedev-agent-skills-router-hero.png"
+heroImage: "./awesome-gamedev-agent-skills-router-hero.webp"
 source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
 ---
 
-![게임 엔진과 개발 작업에 맞는 AI 스킬을 자동으로 연결하는 라우터 대표 이미지](./awesome-gamedev-agent-skills-router-hero.png)
+![게임 엔진과 개발 작업에 맞는 AI 스킬을 자동으로 연결하는 라우터 대표 이미지](./awesome-gamedev-agent-skills-router-hero.webp)
 
 AI 코딩 에이전트에게 게임을 만들어 달라고 할 때 자주 생기는 문제는 필요한 지식이 부족해서가 아닙니다. 오히려 엔진 API, 장르 설계, 입력, 물리, UI, 저장, 최적화, 배포 등 너무 많은 지식이 한꺼번에 섞인다는 데 있습니다.
 

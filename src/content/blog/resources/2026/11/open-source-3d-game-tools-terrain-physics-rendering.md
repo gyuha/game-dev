@@ -10,10 +10,10 @@ tags:
   - rendering
   - game-tools
 source: 'https://www.threads.com/share/BAT7HMRX6-'
-heroImage: './open-source-3d-game-tools-terrain-physics-rendering-hero.png'
+heroImage: './open-source-3d-game-tools-terrain-physics-rendering-hero.webp'
 ---
 
-![지형과 복셀부터 렌더링·애니메이션·물리까지 연결한 오픈소스 3D 게임 제작 도구 모음](./open-source-3d-game-tools-terrain-physics-rendering-hero.png)
+![지형과 복셀부터 렌더링·애니메이션·물리까지 연결한 오픈소스 3D 게임 제작 도구 모음](./open-source-3d-game-tools-terrain-physics-rendering-hero.webp)
 
 AI 코딩 도구로 게임의 장면과 시스템을 빠르게 만들 수 있어도, 3D 게임을 완성된 작품으로 끌어올리는 데에는 별도의 기술이 필요하다. 거대한 지형을 만들고, 땅을 파고, 재질을 입히고, 이펙트를 재생하고, NPC가 길을 찾고, 생성된 메시를 최적화해야 한다.
 

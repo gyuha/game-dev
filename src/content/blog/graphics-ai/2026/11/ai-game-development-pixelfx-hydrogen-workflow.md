@@ -11,10 +11,10 @@ tags:
   - prototyping
   - mobile-game
 source: 'https://youtu.be/0kNMLmZqpIE?si=O5PFPUgJ6xEIuoki'
-heroImage: './ai-game-development-pixelfx-hydrogen-workflow-hero.png'
+heroImage: './ai-game-development-pixelfx-hydrogen-workflow-hero.webp'
 ---
 
-![PixelFX 효과 라이브러리와 AI 코딩 모델, 사람의 플레이테스트가 연결된 게임 제작 파이프라인](./ai-game-development-pixelfx-hydrogen-workflow-hero.png)
+![PixelFX 효과 라이브러리와 AI 코딩 모델, 사람의 플레이테스트가 연결된 게임 제작 파이프라인](./ai-game-development-pixelfx-hydrogen-workflow-hero.webp)
 
 AI에게 “게임을 만들어 줘”라고 요청하면 게임이 완성될까? 영상 속 사례는 가능하다고 말하지만, 실제 과정을 보면 AI가 혼자 모든 일을 한 것은 아니다. 오픈소스 효과 라이브러리가 시각 자산과 제작 규칙을 제공했고, 한 모델이 게임 코드를 작성했으며, 사람이 직접 플레이하면서 불편한 점을 말로 전달했다. 마지막으로 다른 모델이 모바일 대응과 공개 전 점검을 맡았다.
 

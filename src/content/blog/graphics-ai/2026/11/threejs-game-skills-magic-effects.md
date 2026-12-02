@@ -4,11 +4,11 @@ description: "Gemini와 Three.js로 만든 게임 마법 효과 사례를 통해
 pubDate: 2026-11-28
 category: graphics-ai
 tags: ["Three.js", "WebGL", "AI 게임 개발", "게임 이펙트", "코딩 에이전트"]
-heroImage: "./threejs-game-skills-magic-effects-hero.png"
+heroImage: "./threejs-game-skills-magic-effects-hero.webp"
 source: "https://www.threads.com/share/_6q2oNWek"
 ---
 
-![Three.js와 AI 에이전트 스킬로 구현한 게임 마법 효과 대표 이미지](./threejs-game-skills-magic-effects-hero.png)
+![Three.js와 AI 에이전트 스킬로 구현한 게임 마법 효과 대표 이미지](./threejs-game-skills-magic-effects-hero.webp)
 
 게임의 마법 효과는 파티클 하나를 띄우는 일로 끝나지 않습니다. 어떤 타이밍에 발동하고, 플레이어에게 무엇을 예고하며, 적중 순간 어떤 피드백을 주고, 효과가 끝난 뒤 어떻게 정리되는지까지 게임플레이와 함께 설계해야 합니다.
 

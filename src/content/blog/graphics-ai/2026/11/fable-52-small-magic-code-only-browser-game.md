@@ -4,11 +4,11 @@ description: "Fable 5.2로 하루 만에 제작됐다고 소개된 Small Magic�
 pubDate: 2026-11-28
 category: graphics-ai
 tags: ["AI 게임 개발", "브라우저 게임", "절차적 생성", "WebGPU", "게임 프로토타이핑"]
-heroImage: "./fable-52-small-magic-code-only-browser-game-hero.png"
+heroImage: "./fable-52-small-magic-code-only-browser-game-hero.webp"
 source: "https://www.threads.com/share/BAS7t1u2Tb"
 ---
 
-![코드로 생성된 마법 성채를 Cleave 주문으로 파괴하는 브라우저 게임 대표 이미지](./fable-52-small-magic-code-only-browser-game-hero.png)
+![코드로 생성된 마법 성채를 Cleave 주문으로 파괴하는 브라우저 게임 대표 이미지](./fable-52-small-magic-code-only-browser-game-hero.webp)
 
 브라우저에서 바로 실행되는 3D 마법 샌드박스 게임이 공유되었습니다. 제작자 Blendi는 Fable 5.2를 사용해 `Small Magic`을 하루 만에 만들었고, 새 주문인 `Cleave`를 추가했다고 소개했습니다.
 

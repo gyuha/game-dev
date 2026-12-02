@@ -11,10 +11,10 @@ tags:
   - ui-design
   - sound-design
 source: 'https://youtu.be/S9cPt7E0W50'
-heroImage: './ai-game-assets-avoid-slop-resource-strategy-hero.png'
+heroImage: './ai-game-assets-avoid-slop-resource-strategy-hero.webp'
 ---
 
-![AI 생성 결과를 선별하고 구매 에셋과 조합해 일관된 게임 스타일을 만드는 리소스 전략](./ai-game-assets-avoid-slop-resource-strategy-hero.png)
+![AI 생성 결과를 선별하고 구매 에셋과 조합해 일관된 게임 스타일을 만드는 리소스 전략](./ai-game-assets-avoid-slop-resource-strategy-hero.webp)
 
 AI로 게임을 만들면 초반 결과가 빠르게 나온다. 배경 한 장, 아이콘 몇 개, 임시 캐릭터, 간단한 UI까지 짧은 시간 안에 만들 수 있다. 문제는 그다음이다. 캐릭터의 방향마다 그림체가 달라지고, UI는 코드로만 그린 티가 나며, 효과음과 배경음은 서로 다른 게임에서 가져온 것처럼 섞인다.
 

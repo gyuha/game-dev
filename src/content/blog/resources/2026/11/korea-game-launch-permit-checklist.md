@@ -10,10 +10,10 @@ tags:
   - indie-game
   - legal-checklist
 source: 'https://www.threads.com/share/BAS_XVLuKL'
-heroImage: './korea-game-launch-permit-checklist-hero.png'
+heroImage: './korea-game-launch-permit-checklist-hero.webp'
 ---
 
-![게임 개발부터 인허가 확인과 스토어 출시까지의 체크리스트](./korea-game-launch-permit-checklist-hero.png)
+![게임 개발부터 인허가 확인과 스토어 출시까지의 체크리스트](./korea-game-launch-permit-checklist-hero.webp)
 
 게임을 완성한 뒤에야 사업자등록이나 등급분류를 알아보면 출시 일정이 늦어질 수 있다. 어떤 플랫폼에 출시하는지, 무료인지 유료인지, 광고와 인앱결제를 넣는지, 온라인 서비스를 운영하는지에 따라 확인해야 할 제도가 달라지기 때문이다.
 

@@ -10,10 +10,10 @@ tags:
   - coding-agent
   - claude-code
 source: 'https://youtube.com/shorts/blnl5g2ZRig?si=VvVSsPS8eKIcFbL_'
-heroImage: './emilkowalski-skills-ai-animation-game-ui-hero.png'
+heroImage: './emilkowalski-skills-ai-animation-game-ui-hero.webp'
 ---
 
-![AI가 만든 게임 UI 애니메이션을 easing·검토·성능 테스트로 개선하는 과정](./emilkowalski-skills-ai-animation-game-ui-hero.png)
+![AI가 만든 게임 UI 애니메이션을 easing·검토·성능 테스트로 개선하는 과정](./emilkowalski-skills-ai-animation-game-ui-hero.webp)
 
 AI에게 게임 메뉴나 HUD의 애니메이션을 만들어 달라고 하면 화면은 움직이지만 어딘가 어색한 결과가 나올 때가 많다. 패널이 지나치게 튀거나, 알림이 늦게 사라지거나, 버튼을 누를 때마다 불필요한 전환이 반복되기도 한다. 영상은 이 문제를 “AI에게는 감각이 부족하다”는 말로 요약하고, `emilkowalski/skills`라는 디자인 엔지니어링 스킬 모음을 소개한다.
 

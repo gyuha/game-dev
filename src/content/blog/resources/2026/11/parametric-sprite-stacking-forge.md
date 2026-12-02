@@ -10,10 +10,10 @@ tags:
   - game-dev-tools
   - ai
 source: 'https://www.threads.com/share/_gTMN69QN'
-heroImage: './parametric-sprite-stacking-forge-hero.png'
+heroImage: './parametric-sprite-stacking-forge-hero.webp'
 ---
 
-![여러 레이어를 조합해 회전 가능한 게임 오브젝트를 만드는 파라메트릭 스프라이트 스태킹](./parametric-sprite-stacking-forge-hero.png)
+![여러 레이어를 조합해 회전 가능한 게임 오브젝트를 만드는 파라메트릭 스프라이트 스태킹](./parametric-sprite-stacking-forge-hero.webp)
 
 픽셀 아트 오브젝트를 게임에 넣을 때 가장 번거로운 작업 중 하나는 여러 방향의 이미지를 준비하는 일이다. 정면 이미지를 하나 만드는 것과, 플레이어가 빙글 돌려 보거나 카메라가 이동할 때 자연스럽게 보이는 모든 방향을 만드는 것은 전혀 다른 문제다.
 

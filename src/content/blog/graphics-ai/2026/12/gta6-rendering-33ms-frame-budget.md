@@ -4,11 +4,11 @@ description: "GTA 6의 한 프레임을 33밀리초 안에 완성한다는 관�
 pubDate: 2026-12-01
 category: graphics-ai
 tags: ["GTA 6", "게임 그래픽", "렌더링", "오픈 월드", "최적화", "프레임 예산"]
-heroImage: "./gta6-rendering-33ms-frame-budget-hero.png"
+heroImage: "./gta6-rendering-33ms-frame-budget-hero.webp"
 source: "https://youtu.be/y-2RDns6_Hk?si=nm-RBZOaXYxDcm4g"
 ---
 
-![33밀리초 프레임 예산 안에서 거대한 도시를 렌더링하는 게임 엔진 대표 이미지](./gta6-rendering-33ms-frame-budget-hero.png)
+![33밀리초 프레임 예산 안에서 거대한 도시를 렌더링하는 게임 엔진 대표 이미지](./gta6-rendering-33ms-frame-budget-hero.webp)
 
 GTA 6처럼 넓은 도시를 배경으로 하는 게임은 화면에 보이는 건물만 그리지 않습니다. 멀리 있는 지형과 도로, 해 질 녘의 빛, 건물과 차량의 그림자, 젖은 표면의 반사, 화면을 채우는 사람들, 하늘과 공기의 색까지 한 프레임 안에 조정해야 합니다.
 

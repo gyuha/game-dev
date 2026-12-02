@@ -4,11 +4,11 @@ description: "85개의 Three.js 게임 이펙트를 브라우저에서 미리 �
 pubDate: 2026-11-28
 category: graphics-ai
 tags: ["Three.js", "게임 이펙트", "VFX", "WebGL", "게임 개발 리소스"]
-heroImage: "./00gamedevs-threejs-vfx-library-hero.png"
+heroImage: "./00gamedevs-threejs-vfx-library-hero.webp"
 source: "https://www.threads.com/share/_8bQW3kF-"
 ---
 
-![화염, 번개, 얼음, 방어막 등 Three.js 게임 이펙트 라이브러리 대표 이미지](./00gamedevs-threejs-vfx-library-hero.png)
+![화염, 번개, 얼음, 방어막 등 Three.js 게임 이펙트 라이브러리 대표 이미지](./00gamedevs-threejs-vfx-library-hero.webp)
 
 게임 프로토타입을 만들 때 이펙트는 자주 마지막으로 밀립니다. 캐릭터 이동과 충돌, UI를 먼저 구현한 뒤에야 공격 이펙트와 피격 효과를 붙이려고 하면, 개발 막바지에 시각적 피드백을 한꺼번에 처리해야 합니다.
 
