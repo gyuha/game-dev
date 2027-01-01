@@ -28,6 +28,14 @@
 - The image prompt must reflect the post's subject, audience, and visual tone. Inspect the final resized WebP before keeping it, and regenerate or revise it if the subject, composition, readability, dimensions, or file format does not match the article.
 - When updating an existing post, preserve its current image unless the user explicitly asks for a replacement. If a post has no hero image and is being materially revised, add one following this workflow.
 
+## Inline body images
+- While writing a post, if a section needs a visual illustration that text or a Mermaid diagram cannot clearly convey (for example, rendering/shader effects, lighting or art-style comparisons, spatial level layouts, or visual game-feel concepts), proactively generate inline body images instead of leaving the explanation text-only.
+- Keep Mermaid for system architectures, workflows, pipelines, state transitions, and structured comparisons; generate raster images when visual appearance, aesthetics, lighting, or spatial scenes need to be shown directly.
+- Keep inline images purposeful and bounded (typically 1–3 per post when genuinely helpful; avoid decorative filler).
+- Generate inline images with the built-in `image_gen` tool (or `image-generator` subagent) in a clean composition suited to the section (normally 16:9), with no garbled text, logos, watermarks, or fabricated UI unless specifically required.
+- Resize each inline image so its width is no greater than 1280px while preserving aspect ratio (never upscale), convert it to WebP, and save it beside the post as `src/content/blog/<category>/<year>/<month>/<slug>-<section-slug>.webp` (or `<slug>-fig-01.webp`, `<slug>-fig-02.webp`). Do not keep newly generated PNG/JPEG files in the repository.
+- Inspect every resized WebP before keeping it and regenerate if it does not match the section's technical point. Embed it inline where it helps the reader using a relative Markdown path and descriptive Korean alt text: `![섹션 내용을 설명하는 대체 텍스트](./my-post-fig-01.webp)`. Send generated project image files to the user using the configured file-delivery command.
+
 ## Source changes
 - Keep changes scoped and follow nearby Astro, TypeScript, CSS, and Markdown conventions.
 - Content collection schema changes belong in `src/content.config.ts`; shared site metadata and category definitions live in `src/consts.ts`.

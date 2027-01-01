@@ -95,6 +95,7 @@ Body requirements:
 - Add Mermaid diagrams to every major technical section where structure, flow, architecture, timeline, or comparison can be visualized — no upper or lower limit; use as many as clarity demands.
 - Prefer multiple focused Mermaid diagrams over one oversized diagram.
 - Never skip a Mermaid opportunity to save space; diagram coverage is a quality signal.
+- Generate inline body images when a video segment discusses visual, rendering, shader, lighting, art-direction, or spatial game-design concepts that text or Mermaid cannot clearly convey (typically 1–3 purposeful images per post). Follow `AGENTS.md` image rules: generate via built-in image generation (`image_gen` / `image-generator`), resize width `<= 1280px`, convert to WebP, inspect visually, save beside the post as `<slug>-<section-slug>.webp` (or `<slug>-fig-01.webp`), and embed inline with relative Markdown paths and descriptive Korean alt text.
 - Add a `핵심 요약` section and a short `결론` section.
 
 ## Synthesis Rules
